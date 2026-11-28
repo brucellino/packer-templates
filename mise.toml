@@ -6,7 +6,7 @@ prek = "0.5.12"
 uv = "0.13.10"
 packer = "1.16.3"
 python = "3.15.2"
-"github:SemRels/semrel" = "0.28.3"
+"github:SemRels/semrel" = "0.29.0"
 
 
 [settings]
