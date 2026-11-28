@@ -1,3 +1,5 @@
+# ignore ansible cache
+.ansible
 # Cache objects
 packer_cache/
 
