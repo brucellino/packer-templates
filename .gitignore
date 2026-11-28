@@ -1,3 +1,5 @@
+# ignore ansible cache
+.ansible
 # Cache objects
 packer_cache/
 
@@ -17,3 +19,8 @@ package.json
 
 # ignore editor cruft
 .vscode/
+.venv
+
+# semrel
+.semrel-analytics.jsonl
+.semrel/
