@@ -2,6 +2,7 @@
 _.python.venv = { path = ".venv", create = true }
 
 [tools]
+prek = "0.5.12"
 uv = "latest"
 packer = "latest"
 python = "3.13"
