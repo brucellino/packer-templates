@@ -6,6 +6,8 @@ on:
   pull_request:
     branches:
       - main
+permissions:
+  contents: write
 jobs:
   validate:
     strategy:
@@ -39,10 +41,11 @@ jobs:
       - name: Install dependencies
         run: mise tasks run install
       - name: Run ansible-lint
-        run: mise exec -- ansible-lint ${{ matrix.template }}
+        run: ansible-lint ${{ matrix.template }}
       - name: Start Vault Server
+        # Should be a daemon
         run: |
-          mise exec -- vault server -dev -dev-root-token-id=${VAULT_TOKEN} | tee vault-output.txt &
+          vault server -dev -dev-root-token-id=${VAULT_TOKEN} | tee vault-output.txt &
       - name: Enable Secrets mounts
         run: |
           vault secrets enable -path="digitalocean" -description="KV data" kv-v2 ; \
@@ -79,19 +82,12 @@ jobs:
         uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
+      - name: Add release tools
+        uses: jdx/mise-action@v5
         with:
-          node-version: "lts/*"
-      - name: Install dependencies
-        run: |
-          npm install -D \
-            "@semantic-release/commit-analyzer" \
-            "@semantic-release/release-notes-generator" \
-            "@semantic-release/changelog" \
-            "@semantic-release/github" \
-            "@semantic-release/git"
+          install: true
       - name: Release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx semantic-release
+          MISE_ENV: github-actions
+        run: mise tasks run release

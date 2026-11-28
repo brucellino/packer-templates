@@ -1,13 +1,13 @@
 [env]
-_.python.venv = { path = ".venv", create = true }
+_.python.venv = { path = ".venv", create = true, uv_create_args = ["--seed"] }
 
 [tools]
-uv = "latest"
-packer = "latest"
+uv = "0.13.10"
+packer = "1.16.3"
 consul = "2.1.0"
 vault = "2.2.2"
-python = "3.13"
-
+python = "3.15.2"
+"github:SemRels/semrel" = "0.28.3"
 
 [settings]
 python.uv_venv_auto = true
@@ -15,3 +15,7 @@ python.uv_venv_auto = true
 [tasks.install]
 description = "Install dependencies"
 run = "uv pip install -r requirements.txt"
+
+[tasks.release]
+description = "Run a semantic release with semrel"
+run = "semrel release"

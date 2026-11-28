@@ -17,3 +17,8 @@ package.json
 
 # ignore editor cruft
 .vscode/
+.venv
+
+# semrel
+.semrel-analytics.jsonl
+.semrel/
