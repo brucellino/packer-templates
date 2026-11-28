@@ -1,15 +1,15 @@
 [env]
-_.python.venv = { path = ".venv", create = true }
+_.python.venv = { path = ".venv", create = true, uv_create_args = ["--seed"] }
 
 [tools]
 prek = "0.5.12"
-uv = "latest"
+uv = "0.13.10"
 packer = "latest"
-python = "3.14.2"
+python = "3.15.2"
 
 
 [settings]
-python.uv_venv_auto = true
+python.uv_venv_auto = "create|source"
 
 [tasks.install]
 description = "Install dependencies"
