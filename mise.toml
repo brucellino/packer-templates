@@ -5,7 +5,7 @@ _.python.venv = { path = ".venv", create = true }
 prek = "0.5.12"
 uv = "latest"
 packer = "latest"
-python = "3.13"
+python = "3.14.2"
 
 
 [settings]

@@ -4,8 +4,8 @@ _.python.venv = { path = ".venv", create = true }
 [tools]
 uv = "latest"
 packer = "latest"
-consul = "1.18.0"
-vault = "1.21.1"
+consul = "2.1.0"
+vault = "2.2.2"
 python = "3.13"
 
 
