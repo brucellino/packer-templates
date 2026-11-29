@@ -1,0 +1,11 @@
+# Ansible requirements
+---
+collections:
+  - name: community.general
+    version: 14.0.1
+  - name: community.hashi_vault
+    version: 7.1.0
+roles:
+  - name: consul
+    src: https://github.com/brucellino/ansible-role-consul
+    version: v2.3.0
