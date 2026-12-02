@@ -4,7 +4,7 @@ _.python.venv = { path = ".venv", create = true, uv_create_args = ["--seed"] }
 [tools]
 uv = "0.13.10"
 packer = "1.16.3"
-consul = "2.1.0"
+consul = "2.1.1"
 vault = "2.2.2"
 python = "3.15.2"
 "github:SemRels/semrel" = "0.29.0"
