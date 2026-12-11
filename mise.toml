@@ -3,7 +3,7 @@ _.python.venv = { path = ".venv", create = true, uv_create_args = ["--seed"] }
 
 [tools]
 prek = "0.6.1"
-uv = "0.13.13"
+uv = "0.13.14"
 packer = "1.16.3"
 python = "3.15.3"
 "github:SemRels/semrel" = "0.30.1"
