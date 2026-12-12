@@ -1,0 +1,7 @@
+= Indico
+
+Packer template for the https://docs.getindico.io[Indico] event management system.
+
+Provides only the runtime for the celery backend and indico server itself.
+
+Other components should be provided by external images (nginx, redis) in a production deployment.
