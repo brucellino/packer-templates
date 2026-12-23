@@ -7,7 +7,7 @@ packer = "1.16.3"
 consul = "2.1.1"
 vault = "2.2.3"
 python = "3.15.3"
-"github:SemRels/semrel" = "0.32.0"
+"github:SemRels/semrel" = "0.32.1"
 
 [settings]
 python.uv_venv_auto = true
