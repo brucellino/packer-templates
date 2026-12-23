@@ -4,5 +4,5 @@ ansible==15.1.0
 ansible-core
 pyhcl==0.4.5
 pytest==9.2.0
-pytest-testinfra==10.2.2
+pytest-testinfra==11.0.0
 python-consul==1.1.0
